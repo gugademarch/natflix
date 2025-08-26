@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NATFLIX — Preparando seu acesso…</title>
+  <meta name="robots" content="noindex,follow" />
+  <meta name="description" content="Página de pré-venda rápida da NATFLIX. Em instantes você será direcionada para a página oficial de vendas com o seu acesso garantido." />
+</head>
+<body style="display:flex;justify-content:center;align-items:center;height:100vh;background:#0b0b0f;color:white;font-family:Arial,sans-serif;flex-direction:column;text-align:center;">
+  <h1>Quase lá! Levando você para a página oficial da NATFLIX…</h1>
+  <p>Aguarde, você será redirecionada em instantes...</p>
+  <script>
+    const HOTMART_BASE = 'https://go.hotmart.com/G101506271B';
+    const url = new URL(window.location.href);
+    const params = new URLSearchParams(url.search);
+    if(!params.has('utm_source')) params.set('utm_source','bridge');
+    if(!params.has('utm_medium')) params.set('utm_medium','organic');
+    if(!params.has('utm_campaign')) params.set('utm_campaign','natflix_afiliado');
+    const finalUrl = HOTMART_BASE + (HOTMART_BASE.includes('?') ? '&' : '?') + params.toString();
+    setTimeout(() => { window.location.href = finalUrl; }, 3000);
+  </script>
+</body>
+</html>
